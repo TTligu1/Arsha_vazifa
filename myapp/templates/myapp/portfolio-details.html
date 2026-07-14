@@ -1,9 +1,8 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
-  {% load static %}
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
@@ -44,17 +43,17 @@
   <header id="header" class="fixed-top header-inner-pages">
     <div class="container d-flex align-items-center">
 
-      <h1 class="logo me-auto"><a href="index.html">Arsha</a></h1>
+      <h1 class="logo me-auto"><a href="/">Arsha</a></h1>
       <!-- Uncomment below if you prefer to use an image logo -->
       <!-- <a href="index.html" class="logo me-auto"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
 
       <nav id="navbar" class="navbar">
         <ul>
-          <li><a class="nav-link scrollto " href="{%url 'home'%}#hero">Home</a></li>
-          <li><a class="nav-link scrollto" href="{%url 'home'%}#about">About</a></li>
-          <li><a class="nav-link scrollto" href="{%url 'home'%}#services">Services</a></li>
-          <li><a class="nav-link  active scrollto" href="{%url 'home'%}#portfolio">Portfolio</a></li>
-          <li><a class="nav-link scrollto" href="{%url 'home'%}#team">Team</a></li>
+          <li><a class="nav-link scrollto " href="{% url 'index'%}#hero">Home</a></li>
+          <li><a class="nav-link scrollto" href="{% url 'index'%}#about">About</a></li>
+          <li><a class="nav-link scrollto" href="{% url 'index'%}#services">Services</a></li>
+          <li><a class="nav-link  active scrollto" href="{% url 'index'%}#portfolio">Portfolio</a></li>
+          <li><a class="nav-link scrollto" href="{% url 'index'%}#team">Team</a></li>
           <li class="dropdown"><a href="#"><span>Drop Down</span> <i class="bi bi-chevron-down"></i></a>
             <ul>
               <li><a href="#">Drop Down 1</a></li>
@@ -72,8 +71,8 @@
               <li><a href="#">Drop Down 4</a></li>
             </ul>
           </li>
-          <li><a class="nav-link scrollto" href="#contact">Contact</a></li>
-          <li><a class="getstarted scrollto" href="#about">Get Started</a></li>
+          <li><a class="nav-link scrollto" href="{% url 'index'%}#contact">Contact</a></li>
+          <li><a class="getstarted scrollto" href="{% url 'index'%}#about">Get Started</a></li>
         </ul>
         <i class="bi bi-list mobile-nav-toggle"></i>
       </nav><!-- .navbar -->
@@ -88,7 +87,7 @@
       <div class="container">
 
         <ol>
-          <li><a href="index.html">Home</a></li>
+          <li><a href="/">Home</a></li>
           <li>Portfolio Details</li>
         </ol>
         <h2>Portfolio Details</h2>
