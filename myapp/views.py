@@ -10,16 +10,9 @@ def index(request):
         mail = request.POST.get('email')
         mavzu = request.POST.get('subject')
         xabar = request.POST.get('message')
-
-        Murojaat.objects.create(
-            name=ismi,
-            mail=mail,
-            title=mavzu,
-            text=xabar
-        )
-
+        vaqt = datetime.datetime.now()
+        Murojaat.objects.create(name=ismi,mail=mail, title=mavzu,text=xabar,date=vaqt).save()
         return redirect('home')
-
     works = Portfolio.objects.all()
     turlar = Type.objects.all()
     return render(request, 'myapp/index.html', {'works': works, 'types': turlar})
