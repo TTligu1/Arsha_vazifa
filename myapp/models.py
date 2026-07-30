@@ -82,7 +82,6 @@ class Murojaat(models.Model):
     text = models.TextField()
     date = models.DateTimeField(auto_now_add=True)
 
-
     class Meta:
         ordering = ['-date']
         verbose_name = "Murojaat"
@@ -90,5 +89,13 @@ class Murojaat(models.Model):
 
     def __str__(self):
         return self.name
+
+
+
+class Subscribe(models.Model):
+    email = models.EmailField(max_length=50)
+
+    def __str__(self):
+        return self.email
 
 

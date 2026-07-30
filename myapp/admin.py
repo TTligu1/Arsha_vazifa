@@ -107,3 +107,10 @@ class MurojaatAdmin(admin.ModelAdmin):
     list_display = ('id','name', 'mail', 'title', 'date')
 admin.site.register(Murojaat, MurojaatAdmin)
 
+
+
+class AdminSubscribe(admin.ModelAdmin):
+    list_display = ['id', 'email']
+
+admin.site.register(Subscribe , AdminSubscribe)
+
